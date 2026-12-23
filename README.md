@@ -265,7 +265,7 @@ If you want to experiment with programmatic swaps but don't have HSuite provider
 
 ## License
 
-ISC - See package.json for details
+MIT + NO CLAUDE (MITNC-1.0) - see [LICENSE](LICENSE) for details
 
 ## Author
 
